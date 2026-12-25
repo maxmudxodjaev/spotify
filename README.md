@@ -1,16 +1,50 @@
-# React + Vite
+# Spotify Clone (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A dark-mode music player web app built with **React** and **Vite**, inspired by Spotify. It includes a sidebar library, quick-access cards, a search bar, a track list with favorites (likes), and a bottom audio player bar.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Spotify-inspired dark UI:** Sidebar navigation, library playlists, sticky glass-blur search header, and a bottom player bar.
+- **Real audio playback for 3 tracks:** *Night Drive*, *Electric Horizon*, and *Rainy Lo-Fi* play sample MP3 tracks with play/pause, previous/next switching, seek bar, and volume control.
+- **15 mock tracks:** Additional tracks (*Sunset Blvd*, *Lost in Tokyo*, *Gravity Zero*, and more) to populate the catalog and test UI states.
+- **Search & Likes:** Filter tracks by title or artist, and toggle favorites with the heart icon (updates the *Любимые треки* counter).
+- **Active track indicator:** Animated equalizer bars and highlight styling on the currently playing track.
 
-## React Compiler
+## Project Structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```text
+spotify/
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Install dependencies**
+
+   ```bash
+   npm install
+   ```
+
+2. **Start the development server**
+
+   ```bash
+   npm run dev
+   ```
+
+3. **Build for production**
+
+   ```bash
+   npm run build
+   ```
+
+## Notes
+
+- Track covers load placeholder images from `picsum.photos`, and the 3 playable tracks stream sample MP3 files from `soundhelix.com` (an internet connection is required for those assets).
+- The remaining 15 tracks are placeholder entries without audio files (`hasAudio: false`).
